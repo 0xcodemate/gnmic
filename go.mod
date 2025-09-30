@@ -1,6 +1,6 @@
 module github.com/openconfig/gnmic
 
-go 1.21.1
+go 1.23
 
 require (
 	github.com/Shopify/sarama v1.38.1
@@ -61,7 +61,7 @@ require (
 	golang.org/x/crypto v0.18.0
 	golang.org/x/sync v0.6.0
 	google.golang.org/grpc v1.60.1
-	google.golang.org/protobuf v1.32.0
+	google.golang.org/protobuf v1.36.9
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
 	gopkg.in/yaml.v2 v2.4.0
 	k8s.io/api v0.27.4
